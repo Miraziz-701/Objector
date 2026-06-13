@@ -1,0 +1,147 @@
+.object {
+    background-color: #030923FF;
+    position: relative;
+}
+
+.object__wrapper {
+}
+
+.object__list {
+    @include oflex;
+    gap: 133px;
+    height: 821px;
+}
+
+.object__item {
+    max-width: 587px;
+}
+
+.object__create {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: right;
+    text-transform: uppercase;
+
+}
+
+.object__title {
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 150px;
+    text-transform: uppercase;
+    margin-top: -25px;
+    margin-bottom: -25px;
+}
+
+.object__desc {
+    color: #FFFFFFBF;
+    font-weight: 500;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.object__more {
+    @include oflex;
+    gap: 5px;
+    margin-top: 14px;
+}
+
+
+.object__sign {
+    color: #000000;
+    padding: 22px 70px;
+    background-color: #fff;
+    border-radius: 30px;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+    border: solid #292E44FF;
+    border-width: 7px 11px 7px 11px;
+}
+
+.object__call {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 50%;
+    display: flex;
+    border: solid #292E44FF;
+    border-width: 7px 11px 7px 11px;
+    cursor: pointer;
+}
+
+.object__phone {
+
+}
+
+.object__image {
+    display: none;
+}
+
+.object__list::before {
+    content: "";
+    position: absolute;
+    width: 821px;
+    background-image: url('../images/Brown White Modern Minimalist Luxury Fashion R Monogram Logo(1) 1.svg');
+    height: 821px;
+    background-size: cover;
+    top: 0;
+    right: 30px;
+}
+
+.object__list::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 126px;
+    background-image: url('../images/Group 1.svg');
+    top: calc(25% + 140px);
+    right: 10px;
+}
+
+@media only screen and (max-width: 480px) {
+    .object__item {
+        width: 100%;
+    }
+
+    .object__list {
+        flex-direction: column;
+    }
+
+    .object__list::before {
+        display: none;
+    }
+
+    .object__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    .object__create {
+        font-size: 18px;
+    }
+
+    .object__title {
+        font-size: 87px;
+    }
+
+    .object__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .object__title {
+        margin: 0 auto;
+    }
+
+    .object__list::after {
+        display: none;
+    }
+
+    .object__desc {
+        margin: 24px auto 50px;
+        text-align: center;
+    }
+}

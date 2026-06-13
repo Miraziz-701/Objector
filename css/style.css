@@ -1,0 +1,289 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+.header {
+  background-color: #030923;
+  padding: 55px 0;
+}
+
+.header__list {
+  background-color: #292e44;
+  border-radius: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 10px;
+}
+
+.header__drop {
+  display: none;
+}
+
+.header__logo {
+  margin-left: 43px;
+}
+
+.header__links {
+  display: flex;
+  align-items: center;
+  gap: 39px;
+}
+
+.header__sublink {
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.header__register {
+  color: #000000;
+  font-weight: 600;
+  font-size: 20px;
+  text-transform: uppercase;
+  padding: 15px 43px;
+  border-radius: 50px;
+  background-color: #fff;
+}
+
+@media only screen and (max-width: 480px) {
+  .header__list {
+    background-color: #030923;
+  }
+  .header__link {
+    display: none;
+  }
+  .header__register {
+    display: none;
+  }
+  .header__drop {
+    display: block;
+  }
+  .header__logo {
+    margin-left: 0;
+  }
+}
+.object {
+  background-color: #030923;
+  position: relative;
+}
+
+.object__list {
+  display: flex;
+  align-items: center;
+  gap: 133px;
+  height: 821px;
+}
+
+.object__item {
+  max-width: 587px;
+}
+
+.object__create {
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 20px;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.object__title {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 150px;
+  text-transform: uppercase;
+  margin-top: -25px;
+  margin-bottom: -25px;
+}
+
+.object__desc {
+  color: rgba(255, 255, 255, 0.7490196078);
+  font-weight: 500;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.object__more {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 14px;
+}
+
+.object__sign {
+  color: #000000;
+  padding: 22px 70px;
+  background-color: #fff;
+  border-radius: 30px;
+  font-size: 20px;
+  text-transform: uppercase;
+  font-weight: 600;
+  border: solid #292e44;
+  border-width: 7px 11px 7px 11px;
+}
+
+.object__call {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 50%;
+  display: flex;
+  border: solid #292e44;
+  border-width: 7px 11px 7px 11px;
+  cursor: pointer;
+}
+
+.object__image {
+  display: none;
+}
+
+.object__list::before {
+  content: "";
+  position: absolute;
+  width: 821px;
+  background-image: url("../images/Brown White Modern Minimalist Luxury Fashion R Monogram Logo(1) 1.svg");
+  height: 821px;
+  background-size: cover;
+  top: 0;
+  right: 30px;
+}
+
+.object__list::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 126px;
+  background-image: url("../images/Group 1.svg");
+  top: calc(25% + 140px);
+  right: 10px;
+}
+
+@media only screen and (max-width: 480px) {
+  .object__item {
+    width: 100%;
+  }
+  .object__list {
+    flex-direction: column;
+  }
+  .object__list::before {
+    display: none;
+  }
+  .object__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .object__create {
+    font-size: 18px;
+  }
+  .object__title {
+    font-size: 87px;
+  }
+  .object__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .object__title {
+    margin: 0 auto;
+  }
+  .object__list::after {
+    display: none;
+  }
+  .object__desc {
+    margin: 24px auto 50px;
+    text-align: center;
+  }
+}
+.social {
+  background-color: #030923;
+  padding: 10px 0 65px;
+}
+
+.social__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.social__logos {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.social__emoji {
+  width: 29px;
+  height: 29px;
+}
+
+.social__logo1 {
+  background-image: url("../images/twitter(3).svg");
+}
+
+.social__logo2 {
+  background-image: url("../images/facebook-app-symbol(2).svg");
+}
+
+.social__logo3 {
+  background-image: url("../images/instagram(6).svg");
+}
+
+.social__box {
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.4509803922));
+  padding: 10px;
+  border-radius: 53px;
+  display: flex;
+}
+
+.social__add {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+}
+
+.social__photo {
+  width: 30px;
+  height: 25px;
+}
+
+.social__direct1 {
+  background-image: url("../images/Arrow 2.svg");
+  background-size: cover;
+}
+
+.social__direct2 {
+  background-image: url("../images/Arrow 1.svg");
+  background-size: cover;
+}
+
+@media only screen and (max-width: 480px) {
+  .social__logos {
+    display: none;
+  }
+  .social__add {
+    display: none;
+  }
+}/*# sourceMappingURL=style.css.map */

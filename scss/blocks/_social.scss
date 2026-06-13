@@ -1,0 +1,76 @@
+.social {
+    background-color: #030923FF;
+    padding: 10px 0 65px;
+}
+
+.social__wrapper {
+}
+
+.social__list {
+    @include spaceflex;
+}
+
+.social__item {
+}
+
+.social__logos {
+    @include oflex;
+    gap: 48px;
+}
+
+.social__emoji {
+    width: 29px;
+    height: 29px;
+}
+
+.social__logo1 {
+    background-image: url('../images/twitter(3).svg');
+}
+
+.social__logo2 {
+    background-image: url('../images/facebook-app-symbol(2).svg');
+}
+
+.social__logo3 {
+    background-image: url('../images/instagram(6).svg');
+}
+
+.social__box {
+    background-image: linear-gradient(to bottom, #FFFFFF00, #FFFFFF73);
+    padding: 10px;
+    border-radius: 53px;
+    display: flex;
+}
+
+.social__drop {
+}
+
+.social__add {
+    @include oflex;
+    gap: 44px;
+}
+
+.social__photo {
+    width: 30px;
+    height: 25px;
+}
+
+.social__direct1 {
+    background-image: url('../images/Arrow 2.svg');
+    background-size: cover;
+}
+
+.social__direct2 {
+    background-image: url('../images/Arrow 1.svg');
+    background-size: cover;
+}
+
+@media only screen and (max-width: 480px) {
+    .social__logos {
+        display: none;
+    }
+
+    .social__add {
+        display: none;
+    }
+}
